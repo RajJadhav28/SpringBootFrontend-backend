@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<th:block th:include="layout.html:: headercode"></th:block>
+	<title>Document</title>
+</head>
+<body>
+<header th:insert="layout.html :: header"></header>
+	<h1>Welcome to register page</h1>
+	
+	<form action ="" method="post" th:object="${obj}">
+		<table border="1px">
+			<tr><td>Name</td>
+				<td><input type="text" th:field="*{name}"></td>
+				</tr>
+				<tr><td>Email</td>
+				<td><input type="text" th:field="*{email}"></td>
+				</tr>
+				<tr><td>Password</td>
+				<td><input type="text" th:field="*{password}"></td>
+				</tr>
+				<tr>
+					<td> <input type="submit" value="Submit"></td>
+					<td> <input type="reset" value="Reset"></td>
+					</tr>
+					</table>
+					</form>
+</body>
+</html>
